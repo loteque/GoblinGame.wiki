@@ -10,6 +10,27 @@ License
 Copyright © Loteque, maeve 2024 - Present
 
 
+
+
+- ![Overview](#overview)
+  - ![Theme / Setting / Genre](#theme--setting--genre)
+  - ![Targeted platforms](#targeted-platforms)
+  - ![Project _**scope**_](#project-_**scope**_)
+  - ![influences](#influences)
+  - ![The Elevator Pitch](#the-elevator-pitch)
+  - ![Project Description](#project-description)
+  - ![What sets this project apart?](#what-sets-this-project-apart)
+- ![Story and Gameplay](#story-and-gameplay)
+  - ![Story](story)
+  - ![Core Gameplay Mechanics Brief](#core-gameplay-mechanics-brief)
+  - ![Gameplay Brief](gameplay-brief)
+  - ![Core Gameplay Mechanics](#core-gameplay-mechanics)
+  - ![Gameplay](gameplay)
+- ![Assets](assets)
+  - ![2D](2d)
+  - ![Code](code)
+
+
 ## Overview
 ### Theme / Setting / Genre
 - Themes: Environmental conservation
@@ -105,62 +126,62 @@ Pikmin, but goblins with more war
 - They must wander the land, collecting npc goblins, build an army and build up their base in order to destroy the corrupted goblin army and restore the land.
 
 ### Gameplay
-- [x] #30
-- [x] #31
-- [x] #32
+- [ ] Player starts with Player character.
+- [ ] Player explores the map.
+- [ ] Player locates and collects goblins.
 - [x] ~~Player locates breakables.~~ :_**scope**_
-- [x] #33
+- [ ] Player finds a corrupted goblin.
 - [x] ~~NPC Goblins break breakables and collect scrap~~ :_**scope**_
-- [ ] #35
-- [ ] #34
-- [ ] #36
-- [x] #37
-- [ ] #38
-- [ ] #39
-- [ ] #40
-- [ ] #41
-- [ ] #42
-- [ ] #43
-- [ ] #44
-- [ ] #45
-- [ ] #46
+- [ ] Player uses NPCs to Collects Scrap
+- [ ] Player uses NPC Goblins to fight corrupted goblins.
+- [ ] Player creates a Command center
+- [ ] Enemy Command center spawns in
+- [ ] Enemy goblins collect scrap
+- [ ] Player sends NPC goblins to collect scrap.
+- [ ] player and enemy return scrap to their command center
+- [ ] Command center increases upgrade meter
+- [ ] when upgrade meter is full comand center upgrades
+- [ ] when command center upgrades green tiles spread
+- [ ] Corrupted goblins attack command center.
+- [ ] Player attacks corrupted command center.
+- [ ] When player defeats corrupted goblin base (corrupted command center) they win the map.
 
 
 ## Assets
 ### 2D
 ### Textures
-- [ ] #48
+- [ ] Tiling Ground textures
   - [ ] green ground
   - [ ] grey ground
   - [ ] corrupted ground
 - [x] ~~Tiling lava rivers~~ :_**scope**_
-- [ ] #47
+- [ ] Tiling Toxic Sludge Rivers
 
 ### Sprites
 - [ ] NPC Goblins
-  - [ ] #49
-  - [ ] #50
-  - [ ] #51
-  - [ ] #52
-  - [ ] #53
-  - [ ] #54
-  - [ ] #55
+  - [ ] Idle animation (1 directions)(forward)
+  - [ ] Running animation (4 directions)
+  - [ ] Attacking animation (4 directions)
+  - [ ] Hurt animation (1 direction)(forward)
+  - [ ] Collection sprite for basic particle effect
+  - [ ] Thrown animation (goblin flying through air)
+  - [ ] Dying animation (1 direction, spin into forward direction)
 
 - [ ] Player Goblin
-  - [ ] #56
-  - [ ] #57
-  - [ ] #58
-  - [ ] #59
-  - [ ] #60
+  - [ ] Idle animation (1 directions)(forward)
+  - [ ] Walking animation (4 directions)
+  - [ ] Attacking animation (4 directions)
+  - [ ] Hurt animation (1 direction)(forward)
+  - [ ] Dying animation (1 direction, spin into forward direction)
 
 - [ ] Corrupted Goblin (medium size)
-  - [x] #61
-  - [x] #62
-  - [x] #63
-  - [x] #64
-  - [x] #65
-  - [x] #66
-  - [x] #67
+  - [ ] Idle animation (1 directions)(forward)
+  - [ ] Running animation (4 directions)
+  - [ ] Attacking animation (4 directions)
+  - [ ] Hurt animation (1 direction)(forward)
+  - [ ] Collection sprite for basic particle effect
+  - [ ] Thrown animation (goblin flying through air)
+  - [ ] Dying animation (1 direction, spin into forward direction)
 
 - [x] Environment
   - [x] ~~Dead trees~~ :_**scope**_
@@ -169,38 +190,38 @@ Pikmin, but goblins with more war
   - [x] ~~Cliff edges~~ :_**scope**_
     - [x] ~~East and north are the edges~~ :_**scope**_
   - [x] ~~Lava Plumes~~
-  - [ ] #68
+  - [ ] Toxic Plumes
   - [x] ~~Healing pool~~ :_**scope**_
 
 - [ ] Player Goblin Base
-  - [ ] #69
-    - [ ] #70
-  - [ ] #71
-    - [ ] #72
-  - [ ] #73
-    - [ ] #74
+  - [ ] Initial state
+    - [ ] Damaged
+  - [ ] Upgraded state 1
+    - [ ] Damaged
+  - [ ] Upgraded state 2
+    - [ ] Damaged
   - ~~Upgraded state 3~~ :_**scope**_
     - ~~Damaged~~ :_**scope**_
   - ~~Destroyed~~ :_**scope**_
 
 - [ ] Enemy Goblin Base
-  - [x] #75
-    - [x] #76
-  - [x] #77
-    - [x] #78
-  - [x] #79
-    - [x] #80
+  - [ ] Initial state
+    - [ ] Damaged
+  - [ ] Upgraded state 1
+    - [ ] Damaged
+  - [ ] Upgraded state 2
+    - [ ] Damaged
   - [x] ~~Upgraded state 3~~ :_**scope**_
     - [x] ~~Damaged~~ :_**scope**_
   - [x] ~~Destroyed~~ :_**scope**_
 
 - [ ] HUD Elements
-  - [ ] #81
-  - [ ] #82
-  - [ ] #83
-  - [ ] #84
-  - [ ] #85
-  - [ ] #86
+  - [ ] Health bar for player
+  - [ ] Health bar for NPC goblins
+  - [ ] Scrap counter
+  - [ ] Base upgrade status
+  - [ ] Base health bar
+  - [ ] Health bar for npc goblins
   - [x] ~~Destructibles health bar~~ :_**scope**_
 
 ### Code
@@ -210,14 +231,14 @@ Pikmin, but goblins with more war
   - [ ] State
   - [ ] animation
 
-- [ ] NPC Scripts
+- [ ] Actor Scripts
   - [ ] controller
   - [ ] Stats
   - [ ] State
   - [ ] animation
 
 - [ ] Base Scripts
-  - [ ] Base State
+  - [ ] Base
   - [ ] Army Manager
 
 - [ ] Collectables Scripts
@@ -226,9 +247,35 @@ Pikmin, but goblins with more war
 - [ ] Breakables Script
   - [ ] Bases
 
+- [ ] Static Unit Object Script
+  - [ ] Bases
+
 - [ ] Ambient Scripts (Runs in the background)
   - [ ] Game state Manager
   - [ ] Level Manager
   - [ ] HID Manager
   - [ ] Audio Manager
+    - [ ] SFX Manager
+    - [ ] Music Manager
+    <details>
+      <summary>Detailed View</summary>
+    
+    - [ ] SFX Manager
+    - [ ] Music Manager
+      - [ ] tracks which layers of music are playing 
+      - [ ] plays calm music at the beginning of the game
+      - [ ] listens for player_left_base_signal
+        - [ ] if player not in combat 
+        - [ ] checks if this music layer is already playing
+        - [ ] on_player_left_base fades in exploration layer
+      - [ ] listens for damage_taken signal
+        - [ ] checks if this music layer is already playing
+        - [ ] on_damage_taken fades in combat layer
+      - [ ] listens for combat_finished signal
+        - [ ] fades out all music
+        - [ ] starts silence timer
+        - [ ] on silence_timer_timeout
+          - [ ] if base::player_in_base=true and combat=false: fadein calm layer
+          - [ ] else: fadein calm layer and exploration layer
+      </details>    
   - [ ] Environemnt Manager (ground tiles)
