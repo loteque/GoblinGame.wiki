@@ -126,25 +126,25 @@ Pikmin, but goblins with more war
 - They must wander the land, collecting npc goblins, build an army and build up their base in order to destroy the corrupted goblin army and restore the land.
 
 ### Gameplay
-- [ ] Player starts with Player character.
-- [ ] Player explores the map.
-- [ ] Player locates and collects goblins.
+- [x] Player starts with Player character.
+- [x] Player explores the map.
+- [x] Player locates and collects goblins.
 - [x] ~~Player locates breakables.~~ :_**scope**_
-- [ ] Player finds a corrupted goblin.
+- [x] Player finds a corrupted goblin.
 - [x] ~~NPC Goblins break breakables and collect scrap~~ :_**scope**_
-- [ ] Player uses NPCs to Collects Scrap
-- [ ] Player uses NPC Goblins to fight corrupted goblins.
-- [ ] Player creates a Command center
-- [ ] Enemy Command center spawns in
-- [ ] Enemy goblins collect scrap
-- [ ] Player sends NPC goblins to collect scrap.
-- [ ] player and enemy return scrap to their command center
+- [x] Player uses NPCs to Collects Scrap
+- [x] Player uses NPC Goblins to fight corrupted goblins.
+- [x] Player creates a Command center
+- [x] Enemy Command center spawns in
+- [x] Enemy goblins collect scrap
+- [x] Player sends NPC goblins to collect scrap.
+- [x] player and enemy return scrap to their command center
 - [ ] Command center increases upgrade meter
 - [ ] when upgrade meter is full comand center upgrades
 - [ ] when command center upgrades green tiles spread
-- [ ] Corrupted goblins attack command center.
-- [ ] Player attacks corrupted command center.
-- [ ] When player defeats corrupted goblin base (corrupted command center) they win the map.
+- [x] Corrupted goblins attack command center.
+- [x] Player attacks corrupted command center.
+- [x] When player defeats corrupted goblin base (corrupted command center) they win the map.
 
 
 ## Assets
