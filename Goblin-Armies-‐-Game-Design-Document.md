@@ -158,30 +158,30 @@ Pikmin, but goblins with more war
 - [ ] Tiling Toxic Sludge Rivers
 
 ### Sprites
-- [ ] NPC Goblins
-  - [ ] Idle animation (1 directions)(forward)
-  - [ ] Running animation (4 directions)
-  - [ ] Attacking animation (4 directions)
-  - [ ] Hurt animation (1 direction)(forward)
-  - [ ] Collection sprite for basic particle effect
-  - [ ] Thrown animation (goblin flying through air)
-  - [ ] Dying animation (1 direction, spin into forward direction)
+- [x] NPC Goblins
+  - [x] Idle animation (1 directions)(forward)
+  - [x] Running animation (4 directions)
+  - [x] Attacking animation (4 directions)
+  - [x] Hurt animation (1 direction)(forward)
+  - [x] Collection sprite for basic particle effect
+  - [x] Thrown animation (goblin flying through air)
+  - [x] Dying animation (1 direction, spin into forward direction)
 
-- [ ] Player Goblin
-  - [ ] Idle animation (1 directions)(forward)
-  - [ ] Walking animation (4 directions)
-  - [ ] Attacking animation (4 directions)
-  - [ ] Hurt animation (1 direction)(forward)
-  - [ ] Dying animation (1 direction, spin into forward direction)
+- [x] Player Goblin
+  - [x] Idle animation (1 directions)(forward)
+  - [x] Walking animation (4 directions)
+  - [x] Attacking animation (4 directions)
+  - [x] Hurt animation (1 direction)(forward)
+  - [x] Dying animation (1 direction, spin into forward direction)
 
-- [ ] Corrupted Goblin (medium size)
-  - [ ] Idle animation (1 directions)(forward)
-  - [ ] Running animation (4 directions)
-  - [ ] Attacking animation (4 directions)
-  - [ ] Hurt animation (1 direction)(forward)
-  - [ ] Collection sprite for basic particle effect
-  - [ ] Thrown animation (goblin flying through air)
-  - [ ] Dying animation (1 direction, spin into forward direction)
+- [x] Corrupted Goblin (medium size)
+  - [x] Idle animation (1 directions)(forward)
+  - [x] Running animation (4 directions)
+  - [x] Attacking animation (4 directions)
+  - [x] Hurt animation (1 direction)(forward)
+  - [x] Collection sprite for basic particle effect
+  - [x] Thrown animation (goblin flying through air)
+  - [x] Dying animation (1 direction, spin into forward direction)
 
 - [x] Environment
   - [x] ~~Dead trees~~ :_**scope**_
@@ -193,9 +193,9 @@ Pikmin, but goblins with more war
   - [ ] Toxic Plumes
   - [x] ~~Healing pool~~ :_**scope**_
 
-- [ ] Player Goblin Base
-  - [ ] Initial state
-    - [ ] Damaged
+- [x] Player Goblin Base
+  - [x] Initial state
+    - [x] Damaged
   - [ ] Upgraded state 1
     - [ ] Damaged
   - [ ] Upgraded state 2
@@ -204,13 +204,13 @@ Pikmin, but goblins with more war
     - ~~Damaged~~ :_**scope**_
   - ~~Destroyed~~ :_**scope**_
 
-- [ ] Enemy Goblin Base
-  - [ ] Initial state
-    - [ ] Damaged
-  - [ ] Upgraded state 1
-    - [ ] Damaged
-  - [ ] Upgraded state 2
-    - [ ] Damaged
+- [x] Enemy Goblin Base
+  - [x] Initial state
+    - [x] Damaged
+  - [x] Upgraded state 1
+    - [x] Damaged
+  - [x] Upgraded state 2
+    - [x] Damaged
   - [x] ~~Upgraded state 3~~ :_**scope**_
     - [x] ~~Damaged~~ :_**scope**_
   - [x] ~~Destroyed~~ :_**scope**_
